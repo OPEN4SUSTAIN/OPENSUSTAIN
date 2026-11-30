@@ -1,7 +1,7 @@
 # OpenSustain Maintainer Load Report
 
 ## Activity Metrics
-- **Total Commits:** 8
+- **Total Commits:** 7
 - **Unique Contributors:** 1
 - **Top Contributor Share:** 100.00%
 
